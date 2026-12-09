@@ -8,10 +8,10 @@
 **Statement Number:** 48
 
 ## 1. Team Members
-# Name - Ashwini Shivashankar Bhapri
-# USN - 2BL25CS027
-# GitHub Username -asbhapri-lab
 
+| Sl. No. | Name | USN | GitHub Username |
+|---|---|---|---|
+| 1 | Ashwini Shivashankar Bhapri | 2BL25CS027 | asbhapri-lab |
 ## 2. Problem Statement
 
 The objective of this project is to develop a Java-based game character system using Object-Oriented Programming concepts.
