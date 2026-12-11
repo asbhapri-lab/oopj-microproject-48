@@ -39,19 +39,13 @@ The project demonstrates abstract classes, method overriding and runtime polymor
 **Step 1: Compile the program**
 
 ```bash
-javac src/*.java
+javac -d output src/*.java
 ```
 
-**Step 2: Move into the src folder**
+**Step 2: Run the program**
 
 ```bash
-cd src
-```
-
-**Step 3: Run the program**
-
-```bash
-java Main
+java -cp output Main
 ```
 
 ## 5. Sample Input and Expected Output
