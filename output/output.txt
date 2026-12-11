@@ -1,0 +1,4 @@
+===== GAME CHARACTERS =====
+Warrior attacks using a sword!
+Mage attacks using magic!
+Archer attacks using a bow and arrow!
